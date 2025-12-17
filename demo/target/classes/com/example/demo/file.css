@@ -1,0 +1,131 @@
+.root {
+    -fx-background-color: #24343F;
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-translate-x: 10;
+}
+
+.button {
+    -fx-background-color: #3B5566;
+    -fx-text-fill: white;
+    -fx-font-weight: normal;
+    -fx-font-size: 12px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 6 14 6 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.2), 4, 0, 0, 1);
+    -fx-border-color: transparent;
+    -fx-border-radius: 8;
+}
+.button:hover {
+    -fx-background-color: #4D6A7C;
+}
+
+.button:pressed {
+    -fx-background-color: #2D3F4F;
+}
+#btnMyBookings {
+    -fx-background-color: linear-gradient(to bottom, #4D6A7C, #3B5566);
+    -fx-text-fill: white;
+    -fx-font-weight: normal;
+    -fx-font-size: 12px;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-padding: 0 0 0 0;
+}
+
+#btnMyBookings:hover {
+    -fx-background-color: linear-gradient(to bottom, #5C7F94, #4D6A7C);
+}
+
+#btnMyBookings:pressed {
+    -fx-background-color: #2D3F4F;
+}
+
+.label {
+    -fx-text-fill: white;
+    -fx-font-size: 12px;
+    -fx-font-weight: normal;
+}
+#FutureEvents {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+}
+#BookingTitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center-left;
+}
+
+#BookingTitle2 {
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+}
+#ChooseSeatsTitle {
+    -fx-font-size: 16px;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+}
+#available {
+    -fx-font-size: 12px;
+    -fx-text-fill: #7f8c8d;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+}
+
+#occupied {
+    -fx-font-size: 12px;
+    -fx-text-fill: #d60b0b;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+}
+
+#selected {
+    -fx-font-size: 12px;
+    -fx-text-fill: #27b24c;
+    -fx-font-weight: normal;
+    -fx-alignment: center-left;
+}
+
+
+#MyBookingsTitle {
+    -fx-font-size: 20px;
+    -fx-font-weight: normal;
+    -fx-text-fill: white;
+    -fx-alignment: center-left;
+}
+.table-view {
+    -fx-text-fill: black;
+}
+
+.table-cell {
+    -fx-text-fill: black;
+}
+
+
+#A1, #A2, #B1, #B2, #C1, #C2 {
+    -fx-background-color: #34495e;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-min-width: 40px;
+    -fx-min-height: 40px;
+    -fx-max-width: 40px;
+    -fx-max-height: 40px;
+    -fx-background-radius: 50%;
+    -fx-padding: 0;
+    -fx-alignment: center;
+    -fx-border-color: transparent;
+}
+
+
+
